@@ -1,9 +1,3 @@
-# Welcome to the Alt Zone Game Projects UX/UI Workspace! 🎮✨
-
-This is your go-to space for managing and collaborating on **UX/UI tasks** for the **Alt Zone website** and **mobile game**. Our workflow is organized into **“swimming lanes”** to keep tasks clear and manageable. Dive in and follow the process outlined below!
-
----
-
 ## 🛠️ How It Works
 
 ### 1. **Add New Issues**  
