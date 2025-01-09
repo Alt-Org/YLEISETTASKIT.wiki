@@ -19,6 +19,10 @@
 
 ---
 
+For an overview of the current tasks and project progress, check out the [**Swimlanes / Project Board**](https://github.com/orgs/Alt-Org/projects/14/views/1?pane=info).
+
+---
+
 ## 💡 Need Help?  
 If you’re unsure about anything, don’t hesitate to reach out to teammates for guidance. Collaboration is key to our success!
 
