@@ -1,4 +1,3 @@
-## GitHub:
 Welcome to the Alt Zone game projects UX/UI “swimming lanes”.  Here, we give and take assignments relating the UX/UI of the webpage and the mobile game.  As you can see, there are separate “lanes” for different sections of the project. Carefully follow the ones that apply to you.
 
 You can add new issues (aka. to do tasks) and claim them for yourself.  This means you accept the task and are going to complete it. Give the task a well descriptive title and a brief description. Use English if possible. If you have difficulties with this, you can always ask for help.
