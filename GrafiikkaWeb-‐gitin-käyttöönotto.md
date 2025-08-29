@@ -8,11 +8,12 @@
 - Suoritettueasi edelliset vaiheet, voit edetä GrafiikkaWeb -repositorion kloonaamiseen.
   - Repon kloonaaminen tarkoittaa sitä, että tuot repon hakemiston paikalliseen työhakemistoosi.
   - Kloonaaminen on kertaluontoinen prosessi per. työkone ja per. repositorio.
-  - Projektissa on useita repoja, mutta UI/UX -osaajat käyttävät vain tätä kyseistä repositoriota (GrafiikkaWeb).
-  - Voit suorittaa kloonaamisen GitHub Desktop -sovelluksen avulla ja siihen tulee ohjeet tässä dokumentissa.
+  - Projektissa on useita repoja, mutta UI/UX -osaajat käyttävät vain tätä kyseistä repositoriota (_GrafiikkaWeb_).
+  - Voit suorittaa kloonaamisen **GitHub Desktop** -sovelluksen avulla ja siihen tulee ohjeet tässä dokumentissa.
 
 - Aloita repon kloonaaminen klikkaamalla vihreää `Code` -painiketta. 
-  - Siitä avautuu lisävalikko. Sen yhteydessä tarkista URL sekä klikkaa vaihtoehtoa `Open with GitHub Desktop`.
+  - Siitä avautuu lisävalikko. 
+  - Lisävalikossa klikkaa vaihtoehtoa `Open with GitHub Desktop`.
 
 <img width="1248" height="449" alt="image" src="https://github.com/user-attachments/assets/15a2cc91-7396-4d71-88c4-dfa7aa64a589" />
 
