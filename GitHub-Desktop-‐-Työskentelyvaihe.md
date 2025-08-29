@@ -31,7 +31,22 @@
 
 --- 
 
+- Siirrettyäsi haluamasi tiedostot mukaan päivittyy **GitHub Desktop** -sovelluksen keskinäkymä samalla.
+  - `Changes` -kohdassa on allekain listattu kaikki lisäämäsi ja muuttamasi asiat.
+  - Voit tarkastella niitä yksitellen ja esikatsella keskinäkymässä niitä vuorotellen.
+- Vasemmassa alareunassa on Commitin `otsikko ja kuvaus`.
+  - Kirjoita ja kuvaile lyhyesti `Descriptioniin`, mitä olet tuomassa tai tekemässä, _esim. Lisäsin pari uutta kuvaa homepage näkymää varten_
+- Kun olet valmis, klikkaa alareunassa olevaa painiketta sinistä `Commit` -painiketta.
+  - Tämä toiminto ei vielä lähetä muutoksia repoon vaan tallentaa eli _commitoi_ ne. 
 
+<img width="1235" height="803" alt="image" src="https://github.com/user-attachments/assets/918bddab-2cea-4256-a27d-169a31ab9bc6" />
 
+---
 
+- Viimeinen vaihe, niin olet valmis näiden muutoksien kanssa.
+  - _Commitin jälkeen_ vasen reuna _tyhjenee_ ja keskinäkymään ilmestyy **sininen ikkuna**, jossa kehoitetaan `pushaamaan` eli lähettämään tekemäsi muutokset muiden saataville.
+  - Paina sinistä painiketta `Push origin` - ja sitten olet valmis.
+  - Voit tämän jälkeen sulkea GitHub Desktop -sovelluksen tältä kertaa toistaa tämän saman prosessin seuraavalla kerralla, kun teet lisää muutoksia. 
+
+<img width="1244" height="882" alt="image" src="https://github.com/user-attachments/assets/d11e5849-be63-4f37-a485-3443592ea8d8" />
 
