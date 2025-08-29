@@ -4,7 +4,7 @@
   - Tämä tarkoittaa, että avaat ensin työkoneeltasi **Github Desktop** -sovelluksen.
   - Avattuasi sen, näkymä on tällainen. Käydään kaikki siihen liittyvät toiminnot ja painikkeet kuvan alapuolella läpi.
 
-<img width="1242" height="852" alt="image" src="https://github.com/user-attachments/assets/551e6952-8cb9-42cd-be92-091c853cc5fa" />
+<img width="1237" height="856" alt="image" src="https://github.com/user-attachments/assets/ad354110-0ab3-4b02-8328-0bd87397baa7" />
 
 --- 
 
