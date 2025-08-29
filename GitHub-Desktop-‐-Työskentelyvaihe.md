@@ -24,6 +24,7 @@
 - Tässä vaiheessa olet tehnyt _fetch & pull_, joten nyt voit jatkaa.
 - Keskinäkymässä on muutama painike, klikkaa niistä `Show in Explorer`. 
   - Tämä avaa paikallisen työhakemistosi uuteen ikkunaan ja voit siirtää grafiikan sinne alihakemistoihin, _esim._ `UI-UX-Stuff` -kansion hakemistoihin.
+    - _Jos siirrät grafiikkaa ylemmälle tasolle kuin GrafiikkaWeb, ne eivät tule mukaan. Eli huomaathan sijoitella ne siksi alihakemistoihin_
 
 <img width="880" height="673" alt="image" src="https://github.com/user-attachments/assets/ec43fa26-d956-47bc-87d7-8e3ab6dd5976" />
 
@@ -36,7 +37,7 @@
   - Voit tarkastella niitä yksitellen ja esikatsella keskinäkymässä niitä vuorotellen.
 - Vasemmassa alareunassa on Commitin `otsikko ja kuvaus`.
   - Kirjoita ja kuvaile lyhyesti `Descriptioniin`, mitä olet tuomassa tai tekemässä, _esim. Lisäsin pari uutta kuvaa homepage näkymää varten_
-- Kun olet valmis, klikkaa alareunassa olevaa painiketta sinistä `Commit` -painiketta.
+- Kun olet valmis, klikkaa alareunassa olevaa sinistä `Commit` -painiketta.
   - Tämä toiminto ei vielä lähetä muutoksia repoon vaan tallentaa eli _commitoi_ ne. 
 
 <img width="1235" height="803" alt="image" src="https://github.com/user-attachments/assets/918bddab-2cea-4256-a27d-169a31ab9bc6" />
