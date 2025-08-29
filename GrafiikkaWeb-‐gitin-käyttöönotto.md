@@ -5,7 +5,7 @@
 - Tarvitset käyttöoikeudet tähän repositorioon tehdäksesi muutoksia. Pyydä niitä tässä vaiheessa Discrodissa.
 
 ---
-- Suoritettueasi edelliset vaiheet, voit edetä GrafiikkaWeb -repositorion kloonaamiseen.
+- Suoritettuasi edelliset vaiheet, voit edetä GrafiikkaWeb -repositorion kloonaamiseen eli tämän repon käyttöönottoon.
   - Repon kloonaaminen tarkoittaa sitä, että tuot repon hakemiston paikalliseen työhakemistoosi.
   - Kloonaaminen on kertaluontoinen prosessi per. työkone ja per. repositorio.
   - Projektissa on useita repoja, mutta UI/UX -osaajat käyttävät vain tätä kyseistä repositoriota (_GrafiikkaWeb_).
