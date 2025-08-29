@@ -21,19 +21,24 @@
 
 ---
 
-- Nyt GitHub Desktop -sovellukseen aukeaa seuraavanlainen ikkuna.
-  - Varmenna, että URL on oikein sekä valitse sinulle sopiva paikallinen työhakemisto (Local path). 
-  - Kun nämä ovat kunnossa, paina sen jälkeen sinistä `Clone` -painiketta.
+- Kloonaus on aloitettu.
+- Tässä vaiheessa **GitHub Desktop** -sovellukseen aukeaa seuraava ikkuna.
+  - Varmenna, että `Repository URL` on oikein sekä valitse sinulle sopiva paikallinen työhakemisto (`Local path`). 
+  - Näiden ollessa kunnossa, paina sinistä `Clone` -painiketta.
 
 <img width="1235" height="857" alt="image" src="https://github.com/user-attachments/assets/5e178757-389c-445d-9c82-7b037b736c82" />
 
 ---
 
-- Kloonauksen jälkeen GitHub Desktop -sovelluksesi näkymässä on tällainen.
-  - Current repository = GrafiikkaWeb
-  - Current branch = main
+- Kloonaus eli käyttöönottovaihe on nyt suoritettu. Voit pian edetä työskentelyvaiheeseen.
+- Tästä eteenpäin GitHub Desktop -sovelluksesi näkymä on käytännössä tällainen. 
+  - `Current repository` = **GrafiikkaWeb**
+  - `Current branch` = **main**
   - `Fetch origin` / `Pull origin` -painike näiden vieressä
-- Nyt olet suorittanut käyttöönoton ja voit edetä työskentelyvaiheeseen. 
-  - Siinä palataan tähän näkymään ja sen osiin.
+  - Keskinäkymän osiot ja painikkeet käsitellään työskentelyvaiheessa eli siinä luvussa palataan tähän näkymään.
 
 <img width="1231" height="855" alt="image" src="https://github.com/user-attachments/assets/64139c75-e900-4eb2-bc27-f919ffb6172e" />
+
+---
+
+Työskentelyvaihe (ohjaus/linkki tulee)
