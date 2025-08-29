@@ -5,7 +5,7 @@
 - Tarvitset käyttöoikeudet tähän repositorioon tehdäksesi muutoksia. Pyydä niitä tässä vaiheessa Discrodissa.
 
 ---
-- Kun olet suorittanut edelliset vaiheet, niin voit GrafiikkaWeb -repositorion kloonaamiseen.
+- Suoritettueasi edelliset vaiheet, voit edetä GrafiikkaWeb -repositorion kloonaamiseen.
   - Repon kloonaaminen tarkoittaa sitä, että tuot repon hakemiston paikalliseen työhakemistoosi.
   - Kloonaaminen on kertaluontoinen prosessi per. työkone ja per. repositorio.
   - Projektissa on useita repoja, mutta UI/UX -osaajat käyttävät vain tätä kyseistä repositoriota (GrafiikkaWeb).
@@ -28,15 +28,11 @@
 
 ---
 
-- Kun kloonaus on suoritettu, niin GitHub Desktop -sovelluksesi näkymässä on tällainen.
+- Kloonauksen jälkeen GitHub Desktop -sovelluksesi näkymässä on tällainen.
   - Current repository = GrafiikkaWeb
   - Current branch = main
   - `Fetch origin` / `Pull origin` -painike näiden vieressä
-
-<img width="1231" height="855" alt="image" src="https://github.com/user-attachments/assets/64139c75-e900-4eb2-bc27-f919ffb6172e" />
-
 - Nyt olet suorittanut käyttöönoton ja voit edetä työskentelyvaiheeseen. 
   - Siinä palataan tähän näkymään ja sen osiin.
 
-<img width="1230" height="855" alt="image" src="https://github.com/user-attachments/assets/16c681bb-39bf-4454-b7e6-6767a8cb9f74" />
-
+<img width="1231" height="855" alt="image" src="https://github.com/user-attachments/assets/64139c75-e900-4eb2-bc27-f919ffb6172e" />
