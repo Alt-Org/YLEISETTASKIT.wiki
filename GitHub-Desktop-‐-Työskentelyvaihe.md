@@ -48,7 +48,9 @@
   - Paina sinistä painiketta `Push origin` - ja sitten olet valmis.
   - Voit tämän jälkeen sulkea GitHub Desktop -sovelluksen tältä kertaa.
 - Sekä seuraavalla kerralla jälleen toistaa tämän saman prosessin, kun teet lisää muutoksia.
-  - Kun teet tästä rutiinin osaksi työskentelyäsi, opit hyvin nopeasti homman jujun ja pian muistat prosessin vaiheet ilman tätä ohjettakin. 👍 
 
 <img width="1244" height="882" alt="image" src="https://github.com/user-attachments/assets/d11e5849-be63-4f37-a485-3443592ea8d8" />
 
+--- 
+
+_Kun teet tästä rutiinin osaksi työskentelyäsi, opit hyvin nopeasti homman jujun ja pian muistat prosessin vaiheet ilman tätä ohjettakin._ 👍 
